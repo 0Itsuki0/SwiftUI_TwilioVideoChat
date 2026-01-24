@@ -2,7 +2,7 @@
 
 A two-way, multi-person video call app + text-based chats with Twilio Video.
 
-Blog: [SwiftUI: Video Calls With Twilio]()
+Blog: [SwiftUI: Video Calls With Twilio](https://medium.com/@itsuki.enjoy/swiftui-video-calls-with-twilio-b9bbf1561f9f)
 
 This repository contain two part:
 
